@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parcial3 - CRUD Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CRUD Demo - Parcial3</h1>
+    <div class="env">
+      <label for="baseUrl">API Base URL</label>
+      <input id="baseUrl" type="text" placeholder="http://localhost:5291" />
+      <button id="saveBaseUrl">Guardar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="entity">Entidad</label>
+      <select id="entity">
+        <option value="Workers">Workers</option>
+        <option value="Passports">Passports</option>
+        <option value="Tramites">Tramites</option>
+      </select>
+      <button id="refresh">Refrescar</button>
+      <span id="status" class="status"></span>
+    </section>
+
+    <section class="content">
+      <div class="list">
+        <h2>Listado</h2>
+        <table id="dataTable">
+          <thead id="tableHead"></thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="form">
+        <h2>Formulario</h2>
+        <form id="form"></form>
+        <div class="form-actions">
+          <button id="createBtn" type="button">Crear</button>
+          <button id="updateBtn" type="button" disabled>Actualizar</button>
+          <button id="deleteBtn" type="button" disabled>Eliminar</button>
+          <button id="resetBtn" type="button">Limpiar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Simple UI para probar la API.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
